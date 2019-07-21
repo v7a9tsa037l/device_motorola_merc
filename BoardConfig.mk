@@ -109,6 +109,9 @@ BOARD_USES_METADATA_PARTITION := true
 # Platform
 TARGET_BOARD_PLATFORM := mt6899
 
+# Security patch level
+VENDOR_SECURITY_PATCH := 2026-08-01
+
 # SEPolicy
 include device/mediatek/sepolicy_vndr/SEPolicy.mk
 
