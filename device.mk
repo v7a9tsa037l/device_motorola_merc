@@ -27,6 +27,8 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek
 
 # Virtual A/B
+$(call inherit-product, $(SRC_TARGET_DIR)/product/virtual_ab_ota.mk)
+
 PRODUCT_PACKAGES += \
     checkpoint_gc \
     otapreopt_script \
