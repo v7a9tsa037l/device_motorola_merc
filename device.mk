@@ -13,6 +13,7 @@ TARGET_SCREEN_WIDTH := 1272
 
 # FastbootD
 PRODUCT_PACKAGES += \
+    android.hardware.fastboot-service.example_recovery \
     fastbootd
 
 # Health
