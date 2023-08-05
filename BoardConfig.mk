@@ -16,5 +16,9 @@ TARGET_SCREEN_DENSITY := 480
 # Platform
 TARGET_BOARD_PLATFORM := mt6899
 
+# SEPolicy
+include device/mediatek/sepolicy_vndr/SEPolicy.mk
+
 # Inherit proprietary blobs
 include vendor/motorola/merc/BoardConfigVendor.mk
+
