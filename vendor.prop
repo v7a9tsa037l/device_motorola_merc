@@ -18,3 +18,7 @@ ro.audio.spatializer_enabled=true
 ro.audio.stereo_spatialization_enabled=false
 ro.audio.useNewDeviceInventory=true
 ro.audio.ihaladaptervendorextension_enabled=true
+
+# DRM
+drm.service.enabled=true
+ro.netflix.bsp_rev=MT6899-39863-1
