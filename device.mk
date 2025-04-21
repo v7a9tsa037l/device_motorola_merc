@@ -14,7 +14,8 @@ PRODUCT_AAPT_PREF_CONFIG := xxhdpi
 
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    $(LOCAL_PATH) \
+    hardware/mediatek
 
 # Inherit proprietary targets
 $(call inherit-product, vendor/motorola/merc/merc-vendor.mk)
