@@ -20,6 +20,7 @@ from extract_utils.main import (
 namespace_imports = [
     'device/motorola/merc',
     'hardware/mediatek',
+    'hardware/motorola',
 ]
 
 
