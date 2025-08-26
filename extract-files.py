@@ -35,6 +35,9 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 blob_fixups: blob_fixups_user_type = {
+     'vendor/lib64/mt6899/libaalservice.so': blob_fixup()
+	.replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
+
 }  # fmt: skip
 
 module = ExtractUtilsModule(

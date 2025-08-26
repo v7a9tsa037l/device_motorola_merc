@@ -3,6 +3,17 @@
 # AEE
 vendor/lib64/libaedv.so
 
+# AAL
+vendor/lib64/libaal_cust.so
+vendor/lib64/libaal_key.so
+vendor/lib64/libaal_sec.so
+vendor/lib64/mt6899/libaal_cust_func.so;SYMLINK=vendor/lib64/libaal_cust_func.so
+vendor/lib64/mt6899/libaalservice.so;SYMLINK=vendor/lib64/libaalservice.so
+system_ext/lib64/libcomposer_ext.so
+vendor/lib64/mt6899/libpq_sec.so;SYMLINK=vendor/lib64/libpq_sec.so
+vendor/lib64/vendor.mediatek.hardware.composer_ext-V1-ndk.so
+vendor/lib64/vendor.mediatek.hardware.composer_ext@1.0.so
+
 # APU
 vendor/lib64/APUWareApusysAidlServer.so
 vendor/lib64/APUWareUtilsAidlServer.so
