@@ -3,6 +3,20 @@
 # AEE
 vendor/lib64/libaedv.so
 
+# APU
+vendor/lib64/APUWareApusysAidlServer.so
+vendor/lib64/APUWareUtilsAidlServer.so
+vendor/lib64/libapusys.so
+vendor/lib64/libapu_mdw.so
+vendor/lib64/libapu_mdw_batch.so
+vendor/lib64/vendor.mediatek.hardware.apuware.utils@2.0.so
+vendor/lib64/vendor.mediatek.hardware.apuware.utils-V1-ndk.so
+vendor/lib64/vendor.mediatek.hardware.apuware.apusys-V5-ndk.so
+vendor/lib64/libgralloc_extra.so
+vendor/lib64/libged.so
+vendor/lib64/libion_mtk.so
+vendor/lib64/libion_ulit.so
+
 # Audio
 vendor/lib64/hw/audio.primary.mediatek.so;DISABLE_CHECKELF
 vendor/lib64/libbluetooth_audio_session_aidl_mtk.so;DISABLE_DEPS;DISABLE_CHECKELF
