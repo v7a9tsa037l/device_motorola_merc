@@ -14,7 +14,6 @@ TARGET_CPU_VARIANT := cortex-a76
 
 # Virtual A/B
 AB_OTA_PARTITIONS := \
-    dtbo \
     system \
     system_ext \
     product \
@@ -54,6 +53,13 @@ TARGET_NO_BOOTLOADER := true
 # Display
 TARGET_SCREEN_DENSITY := 480
 
+# DTBO
+AB_OTA_PARTITIONS += \
+    dtbo
+
+BOARD_KERNEL_SEPARATED_DTBO := true
+BOARD_DTBOIMG_PARTITION_SIZE := 8388608
+
 # init_boot image
 AB_OTA_PARTITIONS += \
     init_boot
@@ -65,7 +71,6 @@ BOARD_MKBOOTIMG_INIT_ARGS += --header_version $(BOARD_INIT_BOOT_HEADER_VERSION)
 
 # Partitions
 BOARD_FLASH_BLOCK_SIZE := 262144
-BOARD_DTBOIMG_PARTITION_SIZE := 8388608
 
 BOARD_SUPER_PARTITION_SIZE := 25165824000
 BOARD_SUPER_PARTITION_GROUPS := motorola_dynamic_partitions
