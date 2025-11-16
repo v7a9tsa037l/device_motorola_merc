@@ -12,6 +12,16 @@ TARGET_ARCH_VARIANT := armv9-2a
 TARGET_CPU_ABI := arm64-v8a
 TARGET_CPU_VARIANT := cortex-a76
 
+# Virtual A/B
+AB_OTA_PARTITIONS := \
+    dtbo \
+    system \
+    system_ext \
+    product \
+    vendor \
+    system_dlkm \
+    vendor_dlkm
+
 # Boot Image
 AB_OTA_PARTITIONS += \
     boot
