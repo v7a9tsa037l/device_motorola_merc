@@ -69,6 +69,9 @@ AB_OTA_PARTITIONS += \
 BOARD_KERNEL_SEPARATED_DTBO := true
 BOARD_DTBOIMG_PARTITION_SIZE := 8388608
 
+# HIDL
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/config/vintf/manifest.xml
+
 # init_boot image
 AB_OTA_PARTITIONS += \
     init_boot
