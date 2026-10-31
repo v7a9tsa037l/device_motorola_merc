@@ -6,5 +6,12 @@
 
 DEVICE_PATH := device/motorola/merc
 
+# Bootloader
+TARGET_BOOTLOADER_BOARD_NAME := merc
+TARGET_NO_BOOTLOADER := true
+
+# Platform
+TARGET_BOARD_PLATFORM := mt6899
+
 # Inherit proprietary blobs
 include vendor/motorola/merc/BoardConfigVendor.mk
