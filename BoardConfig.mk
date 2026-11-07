@@ -47,6 +47,14 @@ TARGET_BOARD_PLATFORM := mt6899
 # SEPolicy
 include device/mediatek/sepolicy_vndr/SEPolicy.mk
 
+# vendor_boot image
+AB_OTA_PARTITIONS += \
+    vendor_boot
+
+BOARD_INCLUDE_RECOVERY_RAMDISK_IN_VENDOR_BOOT := true
+BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT := true
+BOARD_VENDOR_BOOTIMAGE_PARTITION_SIZE := 67108864
+
 # Inherit proprietary blobs
 include vendor/motorola/merc/BoardConfigVendor.mk
 
