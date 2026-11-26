@@ -25,11 +25,34 @@ PRODUCT_PACKAGES += \
     android.hardware.fastboot-service.example_recovery \
     fastbootd
 
+# Fstab
+PRODUCT_PACKAGES += \
+    fstab.mt6899 \
+    fstab.mt6899.vendor_ramdisk
+
 # Health
 PRODUCT_PACKAGES += \
     android.hardware.health-service.mediatek \
     android.hardware.health-service.mediatek-recovery
 
+# Rootdir
+PRODUCT_PACKAGES += \
+    fstab.mt6899 \
+    init.aee.rc \
+    init.cgroup.rc \
+    init.connectivity.common.rc \
+    init.connectivity.rc \
+    init.insmod.mt6899.cfg \
+    init.insmod.sh \
+    init.mmi.rc \
+    init.modem.rc \
+    init.mt6899.rc \
+    init.mtkgki.rc \
+    init.pstore.rc \
+    init.project.rc \
+    init.sensor_2_0.rc \
+    init_conninfra.rc \
+    ueventd.merc.rc
 # Screen density
 PRODUCT_AAPT_CONFIG := normal
 PRODUCT_AAPT_PREF_CONFIG := xxhdpi
