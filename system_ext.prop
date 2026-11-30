@@ -1,0 +1,5 @@
+# Audio
+audio.offload.disable=false
+audio.offload.gapless.enabled=false
+vendor.audio.parser.ip.buffer.size=262144
+vendor.audio.snd_card.open.retries=50
