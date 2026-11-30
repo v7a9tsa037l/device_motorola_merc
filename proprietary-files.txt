@@ -197,5 +197,21 @@ vendor/etc/audio_param/VoWMicSetting_ParamUnitDesc.xml
 vendor/etc/audio_param/VoWVoiceCommand_AudioParam.xml
 vendor/etc/audio_param/VoWVoiceCommand_ParamUnitDesc.xml
 
+# Bluetooth
+vendor/lib64/libbluetooth_audio_session_mediatek.so
+vendor/lib64/libbluetoothem_mtk.so
+vendor/lib64/libbluetooth_mtk.so
+vendor/lib64/libbluetooth_mtk_pure.so
+vendor/lib64/libbluetooth_relayer.so
+vendor/lib64/libbt-vendor.so
+vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so;DISABLE_CHECKELF;DISABLE_CHECKELF
+vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so;DISABLE_CHECKELF;DISABLE_CHECKELF
+
+# Bluetooth Firmware
+vendor/firmware/BT_FW.cfg
+vendor/firmware/soc7_0_ram_bt_1a_1_hdr.bin
+vendor/firmware/soc7_0_ram_bt_1b_1_hdr.bin
+vendor/firmware/soc7_0_ram_bt_1_1_hdr.bin
+
 # Ladder
 vendor/lib64/libladder.so
