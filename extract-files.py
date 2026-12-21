@@ -32,6 +32,7 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
     'vendor.mediatek.hardware.bluetooth.audio-V1-ndk': lib_fixup_remove,
+    'libcomposer_ext': lib_fixup_vendor_suffix,
 }
 
 blob_fixups: blob_fixups_user_type = {
@@ -73,6 +74,20 @@ blob_fixups: blob_fixups_user_type = {
 	.replace_needed('android.media.audio.common.types-V3-ndk.so', 'android.media.audio.common.types-V5-ndk.so'),
      'vendor/lib64/libspeech_enh_lib.so': blob_fixup()
 	.fix_soname(),
+     'vendor/lib64/hw/mt6899/mapper.mediatek.so': blob_fixup()
+	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+     'vendor/lib64/hw/mt6899/android.hardware.graphics.allocator-V2-mediatek.so': blob_fixup()
+	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+     'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V2-ndk.so': blob_fixup()
+	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+     'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V4-ndk.so': blob_fixup()
+	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+     'vendor/lib64/libgpud.so': blob_fixup()
+	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+     'vendor/bin/hw/mt6899/android.hardware.graphics.allocator-V2-service-mediatek.mt6899': blob_fixup()
+	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+     'vendor/lib64/egl/mt6899/libGLES_mali.so': blob_fixup()
+	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
 
 }  # fmt: skip
 
