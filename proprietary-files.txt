@@ -29,8 +29,8 @@ vendor/lib64/libion_mtk.so
 vendor/lib64/libion_ulit.so
 
 # Audio
-vendor/lib64/hw/audio.primary.mediatek.so;DISABLE_CHECKELF
-vendor/lib64/libbluetooth_audio_session_aidl_mtk.so;DISABLE_DEPS;DISABLE_CHECKELF
+vendor/lib64/hw/audio.primary.mt6899.so;SYMLINK=vendor/lib64/hw/audio.primary.mediatek.so;FIX_SONAME
+vendor/lib64/libbluetooth_audio_session_aidl_mtk.so
 vendor/lib64/libaudiotoolkit_vendor.so
 vendor/lib64/libaualgo_azp_wrapper.so
 vendor/lib64/libbwc.so
@@ -64,7 +64,7 @@ vendor/lib64/libMtkSpeechEnh_swb.so
 vendor/lib64/libmtkspparser.so
 vendor/lib64/libmtkspparser_swb.so
 vendor/lib64/librt_extamp_intf.so
-vendor/lib64/libspeech_enh_lib.so;DISABLE_CHECKELF
+vendor/lib64/libspeech_enh_lib.so
 vendor/lib64/libspeechparser_vendor.so
 vendor/lib64/libfile_op.so
 vendor/lib64/libvow_ap_test_aa.so
@@ -80,16 +80,16 @@ vendor/lib64/libvow_ap_test_trip_nn.so
 vendor/lib64/libvow_comp_test.so
 vendor/lib64/vendor.mediatek.hardware.audio@6.1.so
 vendor/lib64/libaudiopolicyconfigxml_mtk_vendor.so
-vendor/bin/hw/android.hardware.audio.service-aidl.mediatek;DISABLE_DEPS;DISABLE_CHECKELF
+vendor/bin/hw/android.hardware.audio.service-aidl.mediatek
 vendor/etc/init/android.hardware.audio.service-aidl.mediatek.rc
-vendor/lib64/android.hardware.audio.core-impl-mediatek.so;DISABLE_DEPS;DISABLE_CHECKELF
+vendor/lib64/android.hardware.audio.core-impl-mediatek.so
 vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so
 vendor/lib64/hw/vendor.mediatek.hardware.audio-impl.so
 system_ext/lib64/vendor.mediatek.hardware.audio-V1-ndk.so
 system_ext/lib64/vendor.mediatek.hardware.audio@7.1.so
 system_ext/lib64/vendor.mediatek.hardware.audio@8.1.so
-vendor/lib64/hw/android.hardware.soundtrigger3-impl.so;DISABLE_DEPS;DISABLE_CHECKELF
-vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so;DISABLE_CHECKELF
+vendor/lib64/hw/android.hardware.soundtrigger3-impl.so
+vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so
 
 # Audio-configs
 vendor/etc/audio_param/AudioParamOptions_mgvi.xml
@@ -229,8 +229,8 @@ vendor/lib64/libbluetooth_mtk.so
 vendor/lib64/libbluetooth_mtk_pure.so
 vendor/lib64/libbluetooth_relayer.so
 vendor/lib64/libbt-vendor.so
-vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so;DISABLE_CHECKELF;DISABLE_CHECKELF
-vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so;DISABLE_CHECKELF;DISABLE_CHECKELF
+vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so
+vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so
 
 # Bluetooth Firmware
 vendor/firmware/BT_FW.cfg

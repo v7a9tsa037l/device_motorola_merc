@@ -37,6 +37,42 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/mt6899/libaalservice.so': blob_fixup()
 	.replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
+     'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so': blob_fixup()
+	.replace_needed('android.hardware.soundtrigger3-V2-ndk.so', 'android.hardware.soundtrigger3-V4-ndk.so'),
+     'vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so': blob_fixup()
+	.replace_needed('android.hardware.audio.effect-V2-ndk.so', 'android.hardware.audio.effect-V4-ndk.so')
+	.replace_needed('android.media.audio.common.types-V3-ndk.so', 'android.media.audio.common.types-V5-ndk.so'),
+     'vendor/lib64/hw/audio.primary.mt6899.so': blob_fixup()
+	.replace_needed('android.hardware.audio.effect-V2-ndk.so', 'android.hardware.audio.effect-V4-ndk.so')
+	.replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V5-ndk.so')
+	.replace_needed('android.hardware.bluetooth.audio-V4-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so'),
+     'vendor/lib64/libbluetooth_audio_session_aidl_mtk.so': blob_fixup()
+	.replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V5-ndk.so')
+	.replace_needed('android.hardware.bluetooth.audio-V4-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so'),
+     'vendor/lib64/android.hardware.bluetooth.audio-impl-mediatek.so': blob_fixup()
+	.replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V5-ndk.so')
+	.replace_needed('android.hardware.bluetooth.audio-V4-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so'),
+     'vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.1-impl.so': blob_fixup()
+	.replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V5-ndk.so')
+	.replace_needed('android.hardware.bluetooth.audio-V4-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so'),
+     'vendor/lib64/hw/vendor.mediatek.hardware.bluetooth.audio@2.2-impl.so': blob_fixup()
+	.replace_needed('vendor.mediatek.hardware.bluetooth.audio-V1-ndk.so', 'vendor.mediatek.hardware.bluetooth.audio-V5-ndk.so')
+	.replace_needed('android.hardware.bluetooth.audio-V4-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so'),
+     'vendor/lib64/android.hardware.audio.core-impl-mediatek.so': blob_fixup()
+	.replace_needed('android.hardware.bluetooth.audio-V4-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so')
+	.replace_needed('android.hardware.audio.core.sounddose-V2-ndk.so', 'android.hardware.audio.core.sounddose-V4-ndk.so')
+	.replace_needed('android.hardware.audio.core-V2-ndk.so', 'android.hardware.audio.core-V4-ndk.so')
+	.replace_needed('android.media.audio.common.types-V3-ndk.so', 'android.media.audio.common.types-V5-ndk.so'),
+     'vendor/lib64/libaudioprimarydevicehalifclient.so': blob_fixup()
+	.replace_needed('android.hardware.audio.core-V2-ndk.so', 'android.hardware.audio.core-V4-ndk.so'),
+     'vendor/bin/hw/android.hardware.audio.service-aidl.mediatek': blob_fixup()
+	.replace_needed('android.hardware.soundtrigger3-V2-ndk.so', 'android.hardware.soundtrigger3-V4-ndk.so')
+	.replace_needed('android.hardware.audio.core-V2-ndk.so', 'android.hardware.audio.core-V4-ndk.so')
+	.replace_needed('android.hardware.bluetooth.audio-V4-ndk.so', 'android.hardware.bluetooth.audio-V6-ndk.so')
+	.replace_needed('android.hardware.audio.core.sounddose-V2-ndk.so', 'android.hardware.audio.core.sounddose-V4-ndk.so')
+	.replace_needed('android.media.audio.common.types-V3-ndk.so', 'android.media.audio.common.types-V5-ndk.so'),
+     'vendor/lib64/libspeech_enh_lib.so': blob_fixup()
+	.fix_soname(),
 
 }  # fmt: skip
 
