@@ -247,6 +247,11 @@ vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
 vendor/apex/com.google.android.widevine.nonupdatable.apex
 vendor/lib64/liburee_meta_drmkeyinstall.so
 
+# Gatekeeper
+vendor/bin/hw/android.hardware.gatekeeper-service.trustonic
+vendor/etc/init/android.hardware.gatekeeper-service.trustonic.rc
+vendor/etc/vintf/manifest/android.hardware.gatekeeper-service.trustonic.xml
+
 # Ladder
 vendor/lib64/libladder.so
 
