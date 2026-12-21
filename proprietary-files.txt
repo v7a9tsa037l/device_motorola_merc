@@ -238,6 +238,15 @@ vendor/firmware/soc7_0_ram_bt_1a_1_hdr.bin
 vendor/firmware/soc7_0_ram_bt_1b_1_hdr.bin
 vendor/firmware/soc7_0_ram_bt_1_1_hdr.bin
 
+# DRM
+vendor/lib64/liboemcrypto.so
+
+# DRM-Widevine
+vendor/lib64/mediadrm/libdrmclearkeyplugin.so
+vendor/lib64/mediadrm/libmockdrmcryptoplugin.so
+vendor/apex/com.google.android.widevine.nonupdatable.apex
+vendor/lib64/liburee_meta_drmkeyinstall.so
+
 # Ladder
 vendor/lib64/libladder.so
 
