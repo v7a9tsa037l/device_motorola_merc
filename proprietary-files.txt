@@ -343,6 +343,13 @@ system_ext/lib64/vendor.mediatek.hardware.pq@2.2.so
 system_ext/lib64/vendor.mediatek.hardware.pq@2.3.so
 vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so
 
+# Sensors
+vendor/firmware/remoteproc_scp
+vendor/lib64/hw/sensors.mediatek.V2.0.so;SYMLINK=vendor/lib64/hw/sensors.mt6899.so
+vendor/lib64/hw/sensors.dynamic_sensor_hal.so
+vendor/lib64/libhfmanager.so
+vendor/lib64/libhfmanagerwrapper.so
+vendor/lib64/sensors.moto.so
 
 # TEE
 vendor/bin/hw/vendor.trustonic.tee-service

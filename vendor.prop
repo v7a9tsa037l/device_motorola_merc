@@ -161,3 +161,6 @@ ro.vendor.pq.mtk_silky_brigtness_support=0
 persist.vendor.sys.pq.mtk_disp_clarity_support=0
 ro.vendor.mtk_airegionpq_adaptive_support=0
 ro.vendor.pq.mtk_libaibld_name=libaibld.nn6.so
+
+# Sensor
+ro.vendor.mtk.sensor.support=yes
