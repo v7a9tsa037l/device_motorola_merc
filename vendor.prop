@@ -165,6 +165,10 @@ ro.vendor.pq.mtk_libaibld_name=libaibld.nn6.so
 # Sensor
 ro.vendor.mtk.sensor.support=yes
 
+# Logging
+persist.logd.logpersistd.buffer=all
+persist.logd.logpersistd=logcatd
+
 # Media
 ro.vendor.mtk.c2.vdec.fmt.support.level=2
 ro.vendor.mtk.c2.vdec.vpp.turnkey.memc=1
