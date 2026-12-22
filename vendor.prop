@@ -23,6 +23,10 @@ ro.audio.ihaladaptervendorextension_enabled=true
 drm.service.enabled=true
 ro.netflix.bsp_rev=MT6899-39863-1
 
+# Display
+ro.surface_flinger.has_HDR_display=true
+ro.vendor.mtk_cuva_hdr_support=1
+
 # graphic
 ro.hardware.egl=meow
 ro.hardware.hwcomposer=mtk_common
@@ -91,7 +95,6 @@ ro.hardware.gralloc=common
 ro.surface_flinger.vsync_event_phase_offset_ns=9777779
 ro.surface_flinger.vsync_sf_event_phase_offset_ns=-6333333
 ro.surface_flinger.supports_background_blur=1
-ro.surface_flinger.has_HDR_display=true
 ro.surface_flinger.has_wide_color_display=true
 ro.surface_flinger.protected_contents=true
 ro.surface_flinger.use_color_management=true

@@ -237,6 +237,17 @@ vendor/firmware/soc7_0_ram_bt_1a_1_hdr.bin
 vendor/firmware/soc7_0_ram_bt_1b_1_hdr.bin
 vendor/firmware/soc7_0_ram_bt_1_1_hdr.bin
 
+# Display
+vendor/lib64/libvividhdr.so
+vendor/lib64/libpixelflinger.so
+vendor/lib64/libhdrvideo.so
+vendor/etc/panel-vtdr6126a-vdo_dbi.bin
+vendor/etc/panel-rm692h5-cmd_dbi.bin
+vendor/etc/panel-rm692h5-alpha-cmd-spr_dbi.bin
+vendor/etc/panel-nt37801-cmd-120hz_dbi.bin
+vendor/etc/panel-nt37801-cmd-spr_dbi.bin
+vendor/firmware/valhall-1691526.wa
+
 # DRM
 vendor/lib64/liboemcrypto.so
 
