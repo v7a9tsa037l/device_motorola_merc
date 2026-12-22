@@ -272,7 +272,7 @@ vendor/lib64/libpqsharememory.so
 vendor/lib64/libpqtuning.so
 vendor/lib64/vendor.mediatek.hardware.pq_aidl-V2-ndk.so
 vendor/lib64/libpqhdrmetaparser.so
-vendor/lib64/mt6899/libmml.so
+vendor/lib64/mt6899/libmml.so;SYMLINK=vendor/lib64/libmml.so
 vendor/lib64/libsdrparser.so
 vendor/etc/gralloc/cam.xml
 vendor/etc/gralloc/dpu.xml
@@ -310,6 +310,28 @@ vendor/lib64/libpqxmlflagparser.so
 
 # Ladder
 vendor/lib64/libladder.so
+
+# Picture Quality
+vendor/bin/hw/vendor.mediatek.hardware.mmlpq@V1-service
+vendor/bin/hw/vendor.mediatek.hardware.pq_aidl-service
+vendor/etc/init/vendor.mediatek.hardware.mmlpq@V1-service.rc
+vendor/etc/init/vendor.mediatek.hardware.pq_aidl-service.rc
+vendor/etc/pq_flag.xml
+vendor/etc/vintf/manifest/manifest_mmlpq.xml
+vendor/lib64/hw/mt6899/vendor.mediatek.hardware.pq_aidl-impl.so;SYMLINK=vendor/lib64/hw/vendor.mediatek.hardware.pq_aidl-impl.so
+vendor/lib64/libgz_uree.so
+vendor/lib64/libpqframework.so
+vendor/lib64/librgbwlightsensor.so
+vendor/lib64/libscltm.so
+vendor/lib64/mt6899/libmmlpqImpl.so;SYMLINK=vendor/lib64/libmmlpqImpl.so
+vendor/lib64/mt6899/libpq_cust_base.so;SYMLINK=vendor/lib64/libpq_cust_base.so
+vendor/lib64/mt6899/libpqconfig.so;SYMLINK=vendor/lib64/libpqconfig.so
+system_ext/lib64/vendor.mediatek.hardware.pq@2.0.so
+system_ext/lib64/vendor.mediatek.hardware.pq@2.1.so
+system_ext/lib64/vendor.mediatek.hardware.pq@2.2.so
+system_ext/lib64/vendor.mediatek.hardware.pq@2.3.so
+vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so
+
 
 # TEE
 vendor/bin/hw/vendor.trustonic.tee-service

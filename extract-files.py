@@ -38,6 +38,8 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
      'vendor/lib64/mt6899/libaalservice.so': blob_fixup()
 	.replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
+     'vendor/lib64/mt6899/libpqconfig.so': blob_fixup()
+	.replace_needed('android.hardware.sensors-V2-ndk.so', 'android.hardware.sensors-V3-ndk.so'),
      'vendor/lib64/hw/android.hardware.soundtrigger3-impl.so': blob_fixup()
 	.replace_needed('android.hardware.soundtrigger3-V2-ndk.so', 'android.hardware.soundtrigger3-V4-ndk.so'),
      'vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so': blob_fixup()
@@ -82,6 +84,8 @@ blob_fixups: blob_fixups_user_type = {
 	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
      'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V4-ndk.so': blob_fixup()
 	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
+     'vendor/lib64/vendor.mediatek.hardware.pq_aidl-V7-ndk.so': blob_fixup()
+	.replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
      'vendor/lib64/libgpud.so': blob_fixup()
 	.replace_needed('android.hardware.graphics.common-V5-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
      'vendor/bin/hw/mt6899/android.hardware.graphics.allocator-V2-service-mediatek.mt6899': blob_fixup()

@@ -74,6 +74,7 @@ TARGET_USES_VULKAN := true
 
 # HIDL
 DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/config/vintf/manifest.xml
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += $(DEVICE_PATH)/config/vintf/framework_compatibility_matrix.xml
 
 # init_boot image
 AB_OTA_PARTITIONS += \
